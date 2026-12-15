@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Awik-awik Teluk Kecebing dan Telone: Aturan Lindungi Mangrove dan Pesisir</title>
+<meta name="claude:search" content="Infografis interaktif aturan adat (awik-awik) Teluk Kecebing dan Telone di Desa Pemongkong dan Sekaroh, Jerowaru, Lombok Timur. Pilih ekosistem untuk melihat kewajiban, larangan, pemanfaatan yang boleh, dan tangga sanksi. Ada kalkulator denda perusakan mangrove dan pengecek luas tambak. Mirip ringkasan peraturan desa atau perdes pesisir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3ef;--surface:#fff;--ink:#14302b;--muted:#51706a;--line:#cddbd4;--green:#2c7a4b;--lagoon:#1b7a8f;--coral:#c4442f;--amber:#9a6a10;--sg:#dcebe1;--sr:#f7e0dc;--sa:#f5e9cc;--sl:#d9edf1;--accent:var(--green);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1b19;--surface:#142724;--ink:#e3efe9;--muted:#9bb8b0;--line:#2a423d;--green:#5cc08a;--lagoon:#5bbfd3;--coral:#f07f6c;--amber:#e3b04f;--sg:#173a2b;--sr:#42201b;--sa:#3d3114;--sl:#14363e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1b19;--surface:#142724;--ink:#e3efe9;--muted:#9bb8b0;--line:#2a423d;--green:#5cc08a;--lagoon:#5bbfd3;--coral:#f07f6c;--amber:#e3b04f;--sg:#173a2b;--sr:#42201b;--sa:#3d3114;--sl:#14363e;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 "Nunito Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:Bitter,Georgia,serif;line-height:1.2;margin:0}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px 48px}
+header{padding:8px 0 18px}
+h1{font-size:clamp(26px,5vw,38px);font-weight:700}
+.sub{color:var(--muted);margin:8px 0 0;max-width:62ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.facts span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px}
+.search{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding:10px 0 6px}
+input[type=search],input[type=number],select{width:100%;font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+:focus-visible{outline:3px solid var(--lagoon);outline-offset:2px}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:6px 0 10px;scrollbar-width:thin}
+.tab{flex:none;font:600 14px "Nunito Sans",sans-serif;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:8px 12px;cursor:pointer;display:flex;gap:6px;align-items:center}
+.tab i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.tab[aria-selected=true]{background:var(--c);border-color:var(--c);color:#fff}
+.tab[aria-selected=true] i{background:#fff}
+.panel{background:var(--surface);border:1px solid var(--line);border-top:6px solid var(--c);border-radius:10px;padding:20px}
+.panel h2{font-size:24px}
+.pasal{color:var(--muted);font-size:14px;margin:2px 0 10px}
+.intro{margin:0 0 16px;max-width:66ch}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.box{border-radius:8px;padding:14px 16px}
+.box h3{font-size:16px;margin-bottom:8px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:0 0 7px}
+.b-no{background:var(--sr)}.b-must{background:var(--sa)}.b-ok{background:var(--sg)}
+.b-no h3{color:var(--coral)}.b-must h3{color:var(--amber)}.b-ok h3{color:var(--green)}
+.sanksi{margin-top:20px}
+.sanksi h3{font-size:18px;margin-bottom:10px}
+.ladder{list-style:none;margin:0;padding:0 0 0 14px;border-left:3px solid var(--line)}
+.ladder li{position:relative;margin:0 0 10px;padding:8px 12px;background:var(--bg);border-radius:8px}
+.ladder li::before{content:"";position:absolute;left:-23px;top:14px;width:11px;height:11px;border-radius:50%;background:var(--c);border:2px solid var(--surface)}
+.ladder b{display:block;font-size:14px;color:var(--muted)}
+.tool{margin-top:20px;border:1px dashed var(--c);border-radius:10px;padding:16px}
+.tool h3{font-size:17px;margin-bottom:10px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
+label{font-size:14px;color:var(--muted);display:block;margin-bottom:4px}
+.out{margin-top:12px;padding:12px;border-radius:8px;background:var(--sg);font-weight:600}
+.out.bad{background:var(--sr)}
+.res{list-style:none;margin:0;padding:0}
+.res li{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;padding:10px 14px;margin-bottom:8px}
+.res small{display:block;color:var(--muted)}
+mark{background:var(--sa);color:inherit;border-radius:3px}
+.foot{margin-top:24px;color:var(--muted);font-size:14px}
+.theme{float:right;font:600 13px "Nunito Sans",sans-serif;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer}
+@media print{.search,.tabs,.theme{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<button class="theme" id="theme" type="button">Ganti tema</button>
+<h1>Awik-awik Teluk Kecebing dan Telone</h1>
+<p class="sub">Aturan bersama warga Desa Pemongkong dan Desa Sekaroh (Jerowaru, Lombok Timur) untuk menjaga mangrove, lamun, terumbu karang, dan pesisir. Pilih ekosistem untuk melihat apa yang wajib, dilarang, dan apa sanksinya.</p>
+<div class="facts"><span>Ditetapkan 7 Mei 2026</span><span>22 pasal, 8 bab</span><span>Berlaku efektif 3 bulan setelah ditetapkan</span></div>
+</header>
+
+<div class="search"><input type="search" id="q" placeholder="Cari aturan, misalnya: bagang, denda, tambak" aria-label="Cari aturan"></div>
+<div class="tabs" role="tablist" id="tabs" aria-label="Ekosistem dan topik"></div>
+<main id="view"></main>
+<p class="foot">Ringkasan dari dokumen Awik-awik yang disahkan BPD dan Kepala Desa Pemongkong dan Sekaroh, diketahui Plh. Camat Jerowaru. Untuk teks resmi, rujuk dokumen aslinya. Hal yang belum diatur dapat diputuskan kemudian lewat kesepakatan masyarakat (Pasal 20).</p>
+</div>
+
+<script>
+const D=[
+{id:"mangrove",n:"Mangrove",c:"#2c7a4b",p:"Pasal 6, 11, 15",
+intro:"Aturan paling rinci ada di sini: izin membuka tambak, batas luas, larangan menebang, dan cara menanam yang benar.",
+wajib:["Pembukaan tambak di lahan milik sendiri atau lahan negara bermangrove harus punya izin usaha, lalu mengurus rekomendasi Pemerintah Desa dan Pemangku Awik-awik lewat musyawarah desa yang dihadiri warga dusun setempat.","Rekomendasi diberikan setelah menimbang kondisi lingkungan, keberadaan mangrove, dan kepentingan desa.","Kegiatan konservasi atau penanaman harus menghormati hak kepemilikan lahan warga dan memperhatikan kondisi geografis kawasan.","Jarak tanam minimal 7,5 sampai 15 meter dari tebing pantai, sesuai kondisi teluk atau pantai."],
+larang:["Menebang pohon mangrove atau kegiatan yang merusaknya tanpa izin.","Mengambil getah atau bagian lain mangrove dengan cara yang merusak pohon.","Menangkap kepiting, ikan, atau biota di kawasan mangrove dengan parang, linggis, gareng, atau alat sejenis.","Menanam mangrove di lahan milik orang lain tanpa persetujuan pemilik.","Menanam mangrove di jalur lalu lintas perahu, tambatan perahu, atau sampan warga."],
+boleh:["Ekowisata dan silvofishery (wanamina), setelah izin dari Pemangku Awik-awik, Pemerintah Desa, dan instansi terkait.","Buah mangrove untuk bahan olahan, obat, atau pemanfaatan tradisional, selama tidak merusak atau mematikan pohon.","Lahan bermangrove berstatus hak milik untuk tambak garam maksimal 2 Ha; di lahan negara maksimal 5 Ha."],
+sanksi:[["Izin tambak dilanggar (Pasal 6 ayat 1 sampai 3)","Penutupan paksa oleh masyarakat bersama Pemangku Awik-awik dan pemerintah desa. Jika pelaku terus melanjutkan, perkara dilimpahkan ke Aparat Penegak Hukum (APH)."],["Menebang atau merusak, pelanggaran 1","Peringatan tertulis dari Pemerintah Desa dan Pemangku Awik-awik."],["Pelanggaran 2","Sanksi sosial: berada di kawasan mangrove selama 2 jam sebagai pembinaan."],["Pelanggaran 3","Menanam kembali 2 kali jumlah pohon yang dirusak, ditambah denda Rp100.000 per pohon."],["Alat tangkap merusak di mangrove","Hasil dan alat disita, pelaku wajib memulihkan ekosistem. Kerusakan besar atau disengaja dapat dilaporkan ke pihak berwenang."],["Menanam di lahan orang, jalur perahu, atau jarak tanam salah","Wajib mencabut dan membersihkan kembali tanaman mangrove di lokasi itu."]],
+tool:"mangrove"},
+{id:"lamun",n:"Padang Lamun",c:"#1b7a8f",p:"Pasal 7, 12, 16",
+intro:"Lamun adalah tempat ikan berlindung dan mencari makan, sekaligus penyerap karbon biru dan penahan erosi.",
+wajib:["Setiap orang wajib menjaga dan melindungi ekosistem padang lamun."],
+larang:["Menggunakan alat tangkap yang merusak dan tidak ramah lingkungan."],
+boleh:["Mencari ikan dan biota laut lain.","Wisata selam, selama tidak merusak."],
+sanksi:[["Pelanggaran","Alat tangkap dan hasil tangkapan disita, serta denda Rp1.000.000."],["Pelanggaran berulang","Diserahkan kepada APH."]]},
+{id:"karang",n:"Terumbu Karang",c:"#b8572e",p:"Pasal 8, 13, 17",
+intro:"Terumbu karang melindungi pantai dari erosi dan ombak besar, dan menopang perikanan serta wisata bahari.",
+wajib:[],
+larang:["Wisata, penangkapan ikan, dan biota lain dengan bahan peledak, bahan beracun, atau cara dan alat lain yang merusak terumbu karang."],
+boleh:["Mencari ikan dan biota lain.","Usaha ekonomi lain seperti diving dan snorkeling, selama tidak merusak."],
+sanksi:[["Pelanggaran","Alat tangkap dan hasil disita, serta denda Rp1.000.000."],["Pelanggaran berulang","Diserahkan kepada APH."]]},
+{id:"batu",n:"Batu dan Pasir Pantai",c:"#8a6a2f",p:"Pasal 5, 10, 14",
+intro:"Batu dan pasir pantai menjadi benteng alami dari abrasi, jadi pengambilannya dilarang keras.",
+wajib:["Setiap orang wajib menjaga dan melindungi ekosistem batu dan pasir pantai."],
+larang:["Mengambil atau menambang pasir dan batu pantai yang mengancam dan merusak alam.","Mengambil dan memanfaatkan batu dan pasir pantai untuk kebutuhan apa pun."],
+boleh:["Hanya untuk kepentingan penelitian dan ilmu pengetahuan."],
+sanksi:[["Pelanggaran pertama","Denda Rp5.000.000."],["Pelanggaran berikutnya","Denda dua kali lipat dari pelanggaran sebelumnya."],["Pelanggaran berulang","Diserahkan ke Pemerintah Desa dan diproses sesuai hukum. Denda dipakai untuk rehabilitasi pesisir dan dikelola Pemangku Awik-awik."]]},
+{id:"tangkap",n:"Penangkapan Ikan",c:"#3b6ea5",p:"Pasal 9 ayat 1, 18",
+intro:"Aturan menangkap ikan di teluk: lampu penanda, jarak bagang, dan alat yang dilarang.",
+wajib:["Jaring yang dioperasikan malam hari wajib memakai lampu penanda.","Pendirian bagang harus disetujui Pemangku Awik-awik lewat musyawarah.","Jarak antar bagang minimal 200 meter."],
+larang:["Memasang jaring di jalur pelayaran.","Kerakat mini (purse seine) beroperasi di teluk.","Kerakat teri beroperasi dekat bagang dengan jarak kurang dari 10 meter.","Menyelam dengan alat atau bahan yang merusak ekosistem laut.","Menyelam atau memancing di area KJA tanpa izin pemilik.","Merusak mangrove saat memasang sare di areal mangrove.","Nyare di areal pelabuhan warga."],
+boleh:[],
+sanksi:[["Tanpa lampu penanda","Segala kerugian menjadi tanggung jawab sendiri. Jaring yang tersangkut di perahu boleh dipotong tanpa ganti rugi. Jika memakai lampu, pihak yang melanggar wajib mengganti kerugian."],["Jarak atau izin bagang dilanggar","Teguran lisan; jika tidak dipatuhi bagang dipindahkan pemilik; jika tetap melanggar bagang dibongkar masyarakat."],["Kerakat mini atau kerakat teri","Sarana dan peralatan diamankan warga lalu diserahkan ke APH. Pelanggaran jarak kerakat teri hanya berupa teguran lisan."],["Menyelam merusak, atau di KJA tanpa izin","Pertama: teguran dan meninggalkan lokasi. Kedua: alat dan hasil disita. Berulang: dilaporkan ke APH."],["Sare merusak mangrove","Sanksi sama dengan perusakan mangrove."],["Nyare di areal pelabuhan warga","Sare dibongkar."]]},
+{id:"budidaya",n:"Budidaya dan KJA",c:"#6b5aa6",p:"Pasal 9 ayat 2, 18 ayat 6",
+intro:"Pelaku budidaya dari luar dua desa boleh berusaha di teluk dengan syarat, dan harus melibatkan warga lokal.",
+wajib:["Pelaku dari luar dua desa (Pemongkong dan Sekaroh) harus mendapat rekomendasi Pemangku Awik-awik dan Pemerintah Desa lewat musyawarah.","Pelaku dari luar wajib melibatkan masyarakat lokal.","Jarak antar KJA minimal 50 meter."],
+larang:["Menempatkan KJA di jalur pelayaran."],
+boleh:[],
+sanksi:[["Tanpa rekomendasi","Kegiatan tidak diperbolehkan beroperasi."],["Jarak KJA dilanggar","Jarak wajib dipindahkan."],["Tidak dipatuhi","KJA dibongkar oleh masyarakat."]]},
+{id:"lampu",n:"Lampu dan Keamanan",c:"#a8741a",p:"Pasal 9 ayat 3, 18 ayat 7",
+intro:"Aturan agar perahu tidak menabrak bagang atau KJA di malam hari, dan agar instalasi listrik aman.",
+wajib:["Setiap perahu dan sampan yang lewat atau diam di perairan pada malam hari memakai lampu penanda.","Pembudidaya atau pembagang yang memakai listrik PLN harus mendapat izin PLN.","Jarak antar tiang jaringan maksimal 25 meter.","Tinggi bentangan kabel minimal 3 meter dari titik terendah saat air pasang tertinggi.","Setiap tiang dipasangi lampu penanda."],
+larang:[],boleh:[],
+sanksi:[["Tabrakan tanpa lampu penanda","Kerugian menjadi tanggung jawab sendiri; pihak lain tidak berkewajiban mengganti."],["Tabrakan, penabrak memakai lampu","Penabrak wajib mengganti kerugian dan biaya pengobatan."],["Instalasi listrik tidak sesuai aturan","Wajib diperbaiki pemilik. Jika membahayakan, dibongkar."]]},
+{id:"sawek",n:"Sawek (Sawe’)",c:"#1f8a70",p:"Pasal 9 ayat 4, 18 ayat 8 dan 9",
+intro:"Sawek adalah penanda agar sebuah titik tidak diganggu orang lain saat menangkap ikan atau biota laut.",
+wajib:["Sawek berlaku satu kali penggunaan.","Satu sawek hanya untuk satu orang atau satu kelompok."],
+larang:["Mengambil, merusak, atau menghilangkan sawek orang lain yang sudah dipasang di areal perikanan."],boleh:[],
+sanksi:[["Merusak atau menghilangkan sawek","Mengganti sawek."],["Melanggar aturan pemakaian: pertama","Teguran."],["Kedua","Alat tangkap diamankan dan dapat ditebus dengan denda yang diatur Pemangku Awik-awik."],["Ketiga","Alat tangkap dimusnahkan."]]},
+{id:"limbah",n:"Pencemaran",c:"#7a7f2a",p:"Pasal 9 ayat 5, 18 ayat 10",
+intro:"Limbah rumah tangga dan tambak tidak boleh dibuang sembarangan ke pesisir dan laut.",
+wajib:["Setiap petambak wajib mengolah limbah dengan Instalasi Pengelolaan Air Limbah (IPAL).","Setiap orang melaporkan pelanggaran kepada Pemangku Awik-awik untuk diproses."],
+larang:["Membuang sampah cangkang kepiting, siput, atau limbah rumah tangga lain secara sembarangan yang mengganggu ketertiban umum."],boleh:[],
+sanksi:[["Buang sampah sembarangan","Teguran lisan, dan sampah harus dibersihkan."],["Petambak tanpa IPAL: pertama","Peringatan tertulis."],["Kedua","Kegiatan dihentikan sementara."],["Tetap melanggar","Kegiatan ditutup dan diproses sesuai peraturan perundang-undangan."],["Tidak melaporkan pelanggaran","Sanksi sosial, diputuskan lewat musyawarah Pemangku Awik-awik."]]}
+];
+const T={wajib:["Wajib dilakukan","b-must"],larang:["Dilarang","b-no"],boleh:["Boleh dimanfaatkan","b-ok"]};
+const tabs=document.getElementById("tabs"),view=document.getElementById("view"),q=document.getElementById("q");
+let cur="mangrove";
+const esc=s=>s.replace(/[&<>]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[m]));
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+function drawTabs(){tabs.innerHTML=D.map(d=>`<button class="tab" role="tab" style="--c:${d.c}" aria-selected="${d.id===cur&&!q.value}" data-id="${d.id}"><i></i>${d.n}</button>`).join("")}
+function panel(d){
+ const cols=["larang","wajib","boleh"].filter(k=>d[k].length).map(k=>`<div class="box ${T[k][1]}"><h3>${T[k][0]}</h3><ul>${d[k].map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+ const lad=d.sanksi.map(s=>`<li><b>${esc(s[0])}</b>${esc(s[1])}</li>`).join("");
+ return `<section class="panel" style="--c:${d.c}" role="tabpanel"><h2>${d.n}</h2><p class="pasal">${d.p}</p><p class="intro">${d.intro}</p><div class="cols">${cols}</div><div class="sanksi"><h3>Sanksi</h3><ol class="ladder">${lad}</ol></div>${d.tool?tool():""}</section>`}
+function tool(){return `<div class="tool"><h3>Hitung sanksi dan cek batas tambak</h3>
+<div class="row"><div><label for="np">Jumlah pohon mangrove yang dirusak</label><input type="number" id="np" min="0" value="10"></div></div>
+<div class="out" id="o1"></div>
+<div class="row" style="margin-top:14px"><div><label for="ha">Luas tambak garam (Ha)</label><input type="number" id="ha" min="0" step="0.1" value="3"></div><div><label for="st">Status lahan</label><select id="st"><option value="2">Hak milik (maks 2 Ha)</option><option value="5">Lahan negara (maks 5 Ha)</option></select></div></div>
+<div class="out" id="o2"></div></div>`}
+function calc(){const n=document.getElementById("np");if(!n)return;
+ const k=Math.max(0,+n.value||0);document.getElementById("o1").textContent=`Pelanggaran ketiga: tanam kembali ${k*2} pohon (2 kali ${k}) dan denda ${rp(k*100000)}.`;
+ const h=+document.getElementById("ha").value||0,m=+document.getElementById("st").value,o=document.getElementById("o2");
+ const ok=h<=m;o.className="out"+(ok?"":" bad");o.textContent=ok?`${h} Ha masih dalam batas ${m} Ha. Tetap perlu izin dan rekomendasi desa.`:`${h} Ha melebihi batas ${m} Ha untuk status lahan ini.`}
+function search(t){
+ const re=new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi"),hits=[];
+ D.forEach(d=>{["larang","wajib","boleh"].forEach(k=>d[k].forEach(x=>{if(re.test(x))hits.push([d,T[k][0],x]);re.lastIndex=0}));d.sanksi.forEach(s=>{const x=s[0]+": "+s[1];if(re.test(x))hits.push([d,"Sanksi",x]);re.lastIndex=0})});
+ view.innerHTML=hits.length?`<ul class="res">${hits.map(h=>`<li style="--c:${h[0].c}"><small>${h[0].n} · ${h[1]}</small>${esc(h[2]).replace(re,m=>`<mark>${m}</mark>`)}</li>`).join("")}</ul>`:`<p>Tidak ada aturan yang cocok dengan “${esc(t)}”. Coba kata lain, misalnya “denda” atau “bagang”.</p>`}
+function draw(){drawTabs();const t=q.value.trim();if(t){search(t)}else{view.innerHTML=panel(D.find(d=>d.id===cur));calc()}}
+tabs.addEventListener("click",e=>{const b=e.target.closest(".tab");if(b){cur=b.dataset.id;q.value="";draw()}});
+q.addEventListener("input",draw);
+view.addEventListener("input",calc);
+document.getElementById("theme").addEventListener("click",()=>{const r=document.documentElement,d=r.dataset.theme==="dark"||(!r.dataset.theme&&matchMedia("(prefers-color-scheme:dark)").matches);r.dataset.theme=d?"light":"dark"});
+draw();
+</script>
+</body>
+</html>
